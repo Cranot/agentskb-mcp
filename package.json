@@ -1,7 +1,8 @@
 {
   "name": "agentskb-mcp",
   "version": "1.0.0",
-  "description": "Give your AI expert-level knowledge. Researched answers to any problem. Your AI, upgraded.",
+  "private": true,
+  "description": "Documentation and issue tracker for the hosted AgentsKB MCP server (https://mcp.agentskb.com/mcp-kb). Contains no source code.",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -12,12 +13,16 @@
     "developer-tools"
   ],
   "homepage": "https://agentskb.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cranot/agentskb-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cranot/agentskb-mcp/issues"
+  },
   "license": "MIT",
   "author": "AgentsKB",
-  "scripts": {
-    "start": "npx @agentskb/cli mcp"
-  },
-  "dependencies": {
-    "@agentskb/cli": "latest"
-  }
+  "files": [
+    "README.md"
+  ]
 }
